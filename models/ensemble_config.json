@@ -1,0 +1,42 @@
+{
+    "image_size": [
+        224,
+        224
+    ],
+    "class_mapping": {
+        "0": "NORMAL",
+        "1": "PNEUMONIA"
+    },
+    "model_files": {
+        "Custom CNN": "custom_cnn.keras",
+        "MobileNetV2": "mobilenetv2.keras",
+        "DenseNet121": "densenet121.keras"
+    },
+    "ensemble_weights": {
+        "Custom CNN": 0.4,
+        "MobileNetV2": 0.2,
+        "DenseNet121": 0.4
+    },
+    "thresholds": {
+        "Custom CNN": 0.26000000000000006,
+        "MobileNetV2": 0.4600000000000001,
+        "DenseNet121": 0.4700000000000001,
+        "Ensemble": 0.4700000000000001
+    },
+    "dataset_split": {
+        "training": 3815,
+        "validation": 938,
+        "testing": 624
+    },
+    "dataset_source": "paultimothymooney/chest-xray-pneumonia",
+    "preprocessing": {
+        "channels": 3,
+        "resize": "resize_with_pad",
+        "input_range": [
+            0,
+            255
+        ]
+    },
+    "random_seed": 42,
+    "intended_use": "Educational deep learning research only. Not intended for clinical diagnosis."
+}

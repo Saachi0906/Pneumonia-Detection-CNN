@@ -1,0 +1,3 @@
+label,Training,Validation,Testing
+PNEUMONIA,2737,668,390
+NORMAL,1078,270,234
